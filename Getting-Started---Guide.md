@@ -1,38 +1,38 @@
-Technical Documentation
+# Technical Documentation
 
-Technologies used:
-Technologies used:
+## Technologies used:
     1. Springboot 
     2. Angular 8
     3. MySQL
     4. Docker
     5. Machine Learning
-Programming Languages used:
+## Programming Languages used:
     1. Java
     2. Python
     3. HTML
     4. CSS
     5. Typescript
 
-Aim
+## Aim
 Development of a driving analytics product which can:
+
     1. Collect and manage data being sent from hardware connected to OBD ports in multiple vehicles
     2. Provide live information about a vehicle’s different parameters during a trip like vehicle speed, engine RPM, engine load, throttle position etc. on the application dashboard
     3. Perform data crunching and provide the user with detailed information regarding the driver’s performance and the vehicle’s condition based on the driving style.
 
-Back-end
+## Back-end
     1. It consists of a Springboot application connected to a MySQL DB hosted in AWS RDS.
     2. An API is developed which can accept data sent by the hardware through a URL and push it to a database table.
     3. Another API is developed which can take data from a table in the database and provide it to the frontend.
 
-Production Deployment
+## Production Deployment
     1. The Springboot application is deployed using Docker in an EC2 instance using Amazon Web Services.
     2. The Machine Learning model is deployed along with a python application developed using the Flask framework.
     3. An image of the application is created in the local using docker which is then uploaded to Docker-Hub.
     4. This image can then be downloaded in the EC2 instance and deployed
 
 
-The Machine Learning Model
+## The Machine Learning Model
     1. Initially we used a dataset with a shape of 47,514 rows and 33 columns.
     2. After that we checked weather there are any null values in the dataset or not and also used describe function to know the minimum and maximum values of each columns and to know the central tendency values (mean, median & mode)
     3. We have dropped the columns which have more than 50% null values at initial stage of preprocessing. After that as it’s a real data the values can’t be imputed, we dropped the rows with null values and the final shape of the data 29157 rows and 6 columns.
@@ -45,7 +45,7 @@ The Machine Learning Model
     10. And we used different ML Classification Algorithms (logistic regression, multinomial Navie Bayes classifier, Multi-layer perceptron& Artificial Neural Networks).
     11. And finally, we got our best results while using ANN with 200 epochs, with an accuracy of 99% 
 
-Angular 8
+## Angular 8
     1. Dash board is made with login page.
     2. Have used visual studio code as ide. We are connecting our front end to server made in AWS to extract data and plot it accordingly in front end.
     3. Made two types of graphs line chart and pie chart. To plot charts chartjs is used.
