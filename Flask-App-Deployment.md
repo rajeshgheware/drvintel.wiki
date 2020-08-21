@@ -6,3 +6,5 @@
 6. Make sure the model is present in the application folder as a ".pkl" file
 7. Create an image of this application using docker 
 8. Run the docker container in your local and make sure the application is running properly
+9. Install Docker in your EC2 instance
+10. Either transfer the complete folder to the EC2 insatnce through WinSCP or FileZilla and create and image in the instance and run it OR upload the image of the application created in your local to DockerHub and download and run this image in the EC2 instance
